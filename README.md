@@ -43,7 +43,3 @@ include/   Header dependencies
 lib/       Link libraries
 bin/       Windows executable, GLFW runtime, and Makefile
 ```
-
-## Credits and licensing
-
-Include the sources and licenses for any third-party libraries and model assets distributed with the project.
